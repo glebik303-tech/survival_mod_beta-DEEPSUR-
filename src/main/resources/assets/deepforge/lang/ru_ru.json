@@ -1,0 +1,22 @@
+{
+  "itemGroup.deepforge.main": "Глубинное выживание",
+  "item.deepforge.azurite_gem": "Азурит",
+  "item.deepforge.emberite_gem": "Эмберит",
+  "item.deepforge.umbrium_shard": "Осколок умбрия",
+  "item.deepforge.azurite_sword": "Ледяной меч азурита",
+  "item.deepforge.azurite_pickaxe": "Кирка азурита",
+  "item.deepforge.umbrium_sword": "Меч бездны (умбрий)",
+  "item.deepforge.umbrium_axe": "Топор бездны (умбрий)",
+  "item.deepforge.emberite_helmet": "Эмберитовый шлем",
+  "item.deepforge.emberite_chestplate": "Эмберитовый нагрудник",
+  "item.deepforge.emberite_leggings": "Эмберитовые поножи",
+  "item.deepforge.emberite_boots": "Эмберитовые ботинки",
+  "block.deepforge.azurite_ore": "Азуритовая руда",
+  "block.deepforge.emberite_ore": "Эмберитовая руда",
+  "block.deepforge.umbrium_ore": "Умбриевая руда",
+  "block.deepforge.pebble": "Камушек",
+  "block.deepforge.twig": "Веточка",
+  "entity.deepforge.cave_stalker": "Пещерный сталкер",
+  "entity.deepforge.cave_crawler": "Пещерный ползун",
+  "entity.deepforge.crypt_lord": "Повелитель склепа"
+}

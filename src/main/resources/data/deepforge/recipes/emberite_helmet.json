@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EEE",
+    "E E"
+  ],
+  "key": {
+    "E": {
+      "item": "deepforge:emberite_gem"
+    }
+  },
+  "result": {
+    "item": "deepforge:emberite_helmet",
+    "count": 1
+  }
+}

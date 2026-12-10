@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "deepforge:block/umbrium_ore"
+    }
+  }
+}

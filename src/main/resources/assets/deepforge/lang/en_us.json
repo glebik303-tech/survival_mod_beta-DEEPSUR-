@@ -1,0 +1,22 @@
+{
+  "itemGroup.deepforge.main": "Deep Survival",
+  "item.deepforge.azurite_gem": "Azurite",
+  "item.deepforge.emberite_gem": "Emberite",
+  "item.deepforge.umbrium_shard": "Umbrium Shard",
+  "item.deepforge.azurite_sword": "Frost Azurite Sword",
+  "item.deepforge.azurite_pickaxe": "Azurite Pickaxe",
+  "item.deepforge.umbrium_sword": "Abyss Blade (Umbrium)",
+  "item.deepforge.umbrium_axe": "Abyss Axe (Umbrium)",
+  "item.deepforge.emberite_helmet": "Emberite Helmet",
+  "item.deepforge.emberite_chestplate": "Emberite Chestplate",
+  "item.deepforge.emberite_leggings": "Emberite Leggings",
+  "item.deepforge.emberite_boots": "Emberite Boots",
+  "block.deepforge.azurite_ore": "Azurite Ore",
+  "block.deepforge.emberite_ore": "Emberite Ore",
+  "block.deepforge.umbrium_ore": "Umbrium Ore",
+  "block.deepforge.pebble": "Pebble",
+  "block.deepforge.twig": "Twig",
+  "entity.deepforge.cave_stalker": "Cave Stalker",
+  "entity.deepforge.cave_crawler": "Cave Crawler",
+  "entity.deepforge.crypt_lord": "Crypt Lord"
+}

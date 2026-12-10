@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "UU",
+    "US",
+    " S"
+  ],
+  "key": {
+    "U": {
+      "item": "deepforge:umbrium_shard"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "deepforge:umbrium_axe",
+    "count": 1
+  }
+}

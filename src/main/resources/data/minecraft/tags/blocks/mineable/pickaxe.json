@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "deepforge:azurite_ore",
+    "deepforge:emberite_ore",
+    "deepforge:umbrium_ore"
+  ]
+}

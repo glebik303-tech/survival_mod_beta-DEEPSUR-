@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "deepforge",
+  "version": "${version}",
+  "name": "Deep Survival",
+  "description": "Крипты, новые мобы, руды, оружие и броня, камушки и веточки на земле.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.deepforge.DeepForge"
+    ],
+    "client": [
+      "com.deepforge.client.DeepForgeClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

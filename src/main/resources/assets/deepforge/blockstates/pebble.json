@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "deepforge:block/pebble",
+        "y": 0
+      },
+      {
+        "model": "deepforge:block/pebble",
+        "y": 90
+      },
+      {
+        "model": "deepforge:block/pebble",
+        "y": 180
+      },
+      {
+        "model": "deepforge:block/pebble",
+        "y": 270
+      }
+    ]
+  }
+}

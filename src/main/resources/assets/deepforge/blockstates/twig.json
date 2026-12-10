@@ -1,0 +1,22 @@
+{
+  "variants": {
+    "": [
+      {
+        "model": "deepforge:block/twig",
+        "y": 0
+      },
+      {
+        "model": "deepforge:block/twig",
+        "y": 90
+      },
+      {
+        "model": "deepforge:block/twig",
+        "y": 180
+      },
+      {
+        "model": "deepforge:block/twig",
+        "y": 270
+      }
+    ]
+  }
+}
